@@ -50,15 +50,15 @@ public class Census {
     }
 
     public void sortOnAge() {
-        // TODO (Issue #2): Sort 'people' in ascending order of age using Comparator / lambda
+        Collections.sort(people, Comparator.comparingInt(Person::getAge));
     }
 
     public void sortOnHeight() {
-        // TODO (Issue #2): Sort 'people' in ascending order of height using Comparator / lambda
+        people.sort((p1, p2) -> Integer.compare(p1.getHeight(), p2.getHeight()));
     }
 
     public void sortOnGender() {
-        // TODO (Issue #2): Sort 'people' by gender using Boolean.compare(p1.isMale(), p2.isMale())
+        people.sort((p1, p2) -> Boolean.compare(p1.isMale(), p2.isMale()));
     }
 
     @Override
