@@ -18,12 +18,13 @@ public class Census {
     private final List<Person> people = new ArrayList<>();
 
     public void addPerson(Person person) {
-        // TODO (Issue #1): Add person if non-null
+        if (person != null) {
+            people.add(person);
+        }
     }
 
     public boolean removePerson(Person person) {
-        // TODO (Issue #1): Remove person and return result
-        return false;
+        return people.remove(person);
     }
 
     public List<Person> getPeople() {
@@ -31,18 +32,21 @@ public class Census {
     }
 
     public int countPeople() {
-        // TODO (Issue #1): Return total count
-        return 0;
+        return people.size();
     }
 
     public int countMales() {
-        // TODO (Issue #1): Count people where person.isMale() is true
-        return 0;
+        int count = 0;
+        for (Person person : people) {
+            if (person.isMale()) {
+                count++;
+            }
+        }
+        return count;
     }
 
     public int countFemales() {
-        // TODO (Issue #1): Return countPeople() - countMales()
-        return 0;
+        return countPeople() - countMales();
     }
 
     public void sortOnAge() {
