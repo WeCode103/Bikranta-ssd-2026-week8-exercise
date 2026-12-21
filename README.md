@@ -3,10 +3,10 @@
 **The British College (Leeds Beckett University) · Sudan Pudasaini**
 
 ```
-Progress: [████████████░░░░░░] Step 2 of 3 (Issue #2 Active)
+Progress: [████████████████████] 100% Completed! 🏆
 ```
 
 ---
 
-## 🎉 Issue #1 Closed! Next: Issue #2 (`Comparator` Sorting + Merge Conflict!)
-Sync `main` (`git checkout main && git pull origin main`) and read **Task 2** in the **[Issues](../../issues)** tab for step-by-step instructions on triggering and resolving your merge conflict!
+# 🎓 Congratulations! Week 8 Complete!
+You have mastered `Comparator` sorting, the full census collection workflow, and resolving Git merge conflicts.
