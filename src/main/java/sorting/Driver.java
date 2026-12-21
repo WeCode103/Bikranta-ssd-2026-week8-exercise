@@ -7,6 +7,12 @@ package sorting;
  */
 public class Driver {
 
+    /**
+     * Runs the census demonstration, displaying the census before sorting and
+     * after sorting by age, height, and gender.
+     *
+     * @param args command-line arguments; this demo does not require any
+     */
     public static void main(String[] args) {
         Census c = new Census();
 

@@ -37,4 +37,20 @@ public class Step1CensusCountingTest {
         assertEquals(2, c.countMales());
         assertEquals(1, c.countFemales());
     }
+
+    @Test
+    @DisplayName("Person rejects invalid constructor values")
+    void testPersonValidation() {
+        assertThrows(IllegalArgumentException.class, () -> new Person(0, 20, true));
+        assertThrows(IllegalArgumentException.class, () -> new Person(170, -1, true));
+    }
+
+    @Test
+    @DisplayName("Person setters reject invalid values")
+    void testPersonSetterValidation() {
+        Person person = new Person(170, 20, true);
+
+        assertThrows(IllegalArgumentException.class, () -> person.setHeight(-1));
+        assertThrows(IllegalArgumentException.class, () -> person.setAge(-1));
+    }
 }
