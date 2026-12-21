@@ -9,4 +9,4 @@ Progress: [████████████████████] 100% Co
 ---
 
 # 🎓 Congratulations! Week 8 Complete!
-You have mastered `Comparator` sorting, the full census collection workflow, and resolving Git merge conflicts.
+You have mastered **`Comparator` sorting**, **anonymous inner classes vs. lambdas**, and **resolving Git merge conflicts**!
